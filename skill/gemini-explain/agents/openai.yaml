@@ -1,0 +1,7 @@
+interface:
+  display_name: "Gemini Explain"
+  short_description: "Re-explain deeply with Gemini"
+  default_prompt: "Use $gemini-explain to re-explain the preceding answer while preserving its technical depth."
+
+policy:
+  allow_implicit_invocation: false
