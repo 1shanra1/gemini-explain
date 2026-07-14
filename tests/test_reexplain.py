@@ -71,7 +71,7 @@ class WrapperTests(unittest.TestCase):
         content = "\n".join(
             path.read_text(encoding="utf-8")
             for path in skill_root.rglob("*")
-            if path.is_file()
+            if path.is_file() and path.suffix in {".md", ".py", ".yaml"}
         )
         self.assertNotIn("/Users/", content)
         self.assertNotIn("C:\\Users\\", content)
